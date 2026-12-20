@@ -14,15 +14,17 @@ Trazip reúne diagnósticos de conectividad, análisis de tráfico e inteligenci
 
 ## Descargas de TRAZIP 1.1.0
 
-En [Descargas oficiales](https://github.com/kerwilgil/trazip-network/releases) encontrarás los paquetes publicados. Comprueba que el encabezado indique **v1.1.0** antes de descargar. Si todavía aparece una versión anterior, la nueva distribución sigue en preparación. Cada descarga tiene un archivo `.sha256` para verificar su integridad.
+En [Descargas oficiales](https://github.com/kerwilgil/trazip-network/releases) encontrarás los paquetes publicados. Comprueba que el encabezado indique **v1.1.0** antes de descargar. Si todavía aparece una versión anterior, la nueva distribución sigue en preparación. Cada descarga tiene un archivo `.sha256` para verificar su integridad. Además, cada plataforma (Windows, macOS y Ubuntu) incluye su inventario de componentes SBOM en formato CycloneDX (`.cdx.json`).
 
 | Plataforma | Paquete | Uso y límites |
 |---|---|---|
 | Windows amd64 | `TRAZIP-1.1.0-Setup.exe` o `TRAZIP-1.1.0-portable.zip` | Requiere WebView2. Para capturar en vivo desde un adaptador local, instala Npcap por separado. Puedes abrir PCAP y TXT sin Npcap. |
-| macOS arm64 (Apple Silicon) | ZIP | **La app no está notarizada por Apple.** macOS puede mostrar una advertencia al abrirla. La captura local requiere acceso a BPF. Actualización manual. |
-| Ubuntu 24.04 amd64 | `.deb` | Sin captura en vivo, sin escaneo Wi-Fi y sin actualización automática. Funcionan el análisis de PCAP, las trazas SS7 TXT, OSINT y los demás módulos. |
+| macOS arm64 (Apple Silicon) | `TRAZIP-macos-1.1.0-arm64.zip` | **La app no está notarizada por Apple.** macOS puede mostrar una advertencia al abrirla. La captura local requiere acceso a BPF. Actualización manual. |
+| Ubuntu 24.04 amd64 | `trazip_1.1.0_amd64.deb` | Sin captura en vivo, sin escaneo Wi-Fi y sin actualización automática. Funcionan el análisis de PCAP, las trazas SS7 TXT, OSINT y los demás módulos. |
 
 **Modo portable en Windows.** Descomprime el ZIP completo en una carpeta con permisos de escritura y ejecuta `TRAZIP.exe` desde allí. Conserva las subcarpetas junto al ejecutable.
+
+**Instalación en Ubuntu 24.04.** Ejecuta `sudo apt install ./trazip_1.1.0_amd64.deb` (instala las dependencias automáticamente) y abre `trazip` desde el menú de aplicaciones o la terminal.
 
 Solo Windows dispone del actualizador integrado. La comprobación puede ser automática y el usuario confirma la descarga e instalación. En macOS y Ubuntu, descarga e instala manualmente el paquete nuevo.
 

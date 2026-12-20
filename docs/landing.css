@@ -413,7 +413,8 @@ code {
   margin-bottom: 0.9rem;
 }
 .tag.soft { color: #f2b54a; border-color: rgb(242 181 74 / 0.4); }
-#mac, #descargar { scroll-margin-top: 4.5rem; }
+#mac, #ubuntu, #descargar { scroll-margin-top: 4.5rem; }
+.option code { overflow-wrap: anywhere; }
 .hashes {
   margin-top: 1.1rem;
   padding: 0.8rem 0.9rem;

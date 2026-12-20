@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Trazip · Diagnóstico e inteligencia de red y VoIP desde el escritorio</title>
-  <meta name="description" content="Trazip reúne diagnóstico de conectividad, análisis de capturas PCAP, VoIP y SS7, e inteligencia IP, BGP y de dominios en una sola sesión. Procesa las capturas en tu equipo. Versión 1.0.0 para Windows x64.">
+  <meta name="description" content="Trazip reúne diagnóstico de conectividad, análisis de capturas PCAP, VoIP y SS7, e inteligencia IP, BGP y de dominios en una sola sesión. Procesa las capturas en tu equipo. Versión 1.1.0 para Windows x64, macOS Apple Silicon y Ubuntu 24.04 amd64.">
   <meta property="og:title" content="Trazip · Diagnóstico e inteligencia de red y VoIP">
   <meta property="og:description" content="Diagnóstico, tráfico e inteligencia de red en una sola sesión. Las capturas se procesan en tu equipo.">
   <meta property="og:image" content="https://kerwilgil.github.io/trazip-network/assets/screenshots/resumen.png">
@@ -60,19 +60,20 @@
       </svg>
 
       <div class="wrap hero-copy">
-        <p class="eyebrow"><span class="dot" aria-hidden="true"></span>Versión 1.0.0 estable · Windows x64</p>
+        <p class="eyebrow"><span class="dot" aria-hidden="true"></span>Versión 1.1.0 estable · Windows, macOS y Ubuntu</p>
         <p class="tagline">Motor de observaciones de red · local-first</p>
         <h1>Diagnóstico, tráfico e inteligencia de red <span>en una sola sesión.</span></h1>
         <p class="lede">Trazip reúne diagnósticos de conectividad, análisis de capturas, VoIP e inteligencia de red en el escritorio. Procesa las capturas en tu equipo y separa lo que observa de lo que aportan proveedores externos.</p>
         <div class="actions">
-          <a class="btn primary" href="https://github.com/kerwilgil/trazip-network/releases/download/v1.0.0/TRAZIP-1.0.0-Setup.exe">Descargar para Windows <span aria-hidden="true">→</span></a>
-          <a class="btn" href="https://github.com/kerwilgil/trazip-network/releases/download/v1.0.0/TRAZIP-1.0.0-portable.zip">Versión portable (ZIP)</a>
+          <a class="btn primary" href="https://github.com/kerwilgil/trazip-network/releases/download/v1.1.0/TRAZIP-1.1.0-Setup.exe">Descargar para Windows <span aria-hidden="true">→</span></a>
+          <a class="btn" href="https://github.com/kerwilgil/trazip-network/releases/download/v1.1.0/TRAZIP-1.1.0-portable.zip">Versión portable (ZIP)</a>
         </div>
         <div class="alt">
-          <span>¿Usas un Mac con Apple Silicon?</span>
-          <a class="pill" href="#mac">Distribución inicial para macOS <span aria-hidden="true">→</span></a>
+          <span>¿Usas macOS o Ubuntu?</span>
+          <a class="pill" href="#mac">macOS Apple Silicon <span aria-hidden="true">→</span></a>
+          <a class="pill" href="#ubuntu">Ubuntu 24.04 <span aria-hidden="true">→</span></a>
         </div>
-        <p class="meta mono">Windows x64 · requiere WebView2 <span aria-hidden="true">/</span> macOS ARM64 sin notarizar <span aria-hidden="true">/</span> Español e inglés</p>
+        <p class="meta mono">Windows x64 · requiere WebView2 <span aria-hidden="true">/</span> macOS ARM64 sin notarizar <span aria-hidden="true">/</span> Ubuntu 24.04 amd64 <span aria-hidden="true">/</span> Español e inglés</p>
       </div>
 
       <div class="wrap">
@@ -93,11 +94,11 @@
         <ul class="caps">
           <li>
             <p class="cap-tag mono">NET</p>
-            <div><h3>Diagnóstico de red</h3><p>Ping, traceroute, MTR, medición de rendimiento, monitores y exploración LAN y Wi-Fi, según plataforma y permisos.</p></div>
+            <div><h3>Diagnóstico de red</h3><p>Ping, traceroute, MTR, medición de rendimiento, monitores y exploración LAN y Wi-Fi, según plataforma y permisos. En Windows, la vista Wi-Fi distingue radio apagada, radio encendida sin asociación y conexión activa.</p></div>
           </li>
           <li>
             <p class="cap-tag mono">PCAP</p>
-            <div><h3>Tráfico y capturas</h3><p>Lee PCAP y PCAPNG y analiza flujos, endpoints, DNS, HTTP, TLS/SNI y WebSocket. Captura en vivo con permisos del sistema y recepción TZSP con <code>tzsp-sender</code>.</p></div>
+            <div><h3>Tráfico y capturas</h3><p>Lee PCAP y PCAPNG y analiza flujos, endpoints, DNS, HTTP, TLS/SNI y WebSocket. También abre trazas SS7 TXT de AXE. Captura en vivo con permisos del sistema y recepción TZSP con <code>tzsp-sender</code>.</p></div>
           </li>
           <li>
             <p class="cap-tag mono">BGP</p>
@@ -105,11 +106,11 @@
           </li>
           <li>
             <p class="cap-tag mono">DNS</p>
-            <div><h3>Dominios, web y OSINT</h3><p>DNS, datos registrales y de correo, certificados, referencias CVE e infraestructura. Exporta en XLSX o CSV comprimido. El reconocimiento activo exige autorización y alcance definido.</p></div>
+            <div><h3>Dominios, web y OSINT</h3><p>DNS, datos registrales y de correo, certificados, referencias CVE —incluido el catálogo CISA KEV— e infraestructura. Exporta en XLSX o CSV comprimido. El reconocimiento activo exige autorización y alcance definido.</p></div>
           </li>
           <li>
             <p class="cap-tag mono">SIP</p>
-            <div><h3>VoIP y SS7</h3><p>Correlaciona SIP, SDP y RTP/RTCP, estima la calidad y reconstruye o exporta el audio. Analiza SS7 sin conexión con los enlaces y mensajes admitidos.</p></div>
+            <div><h3>VoIP y SS7</h3><p>Correlaciona SIP, SDP y RTP/RTCP, estima la calidad y reconstruye o exporta el audio. Analiza SS7 sin conexión, incluidas las trazas TXT de AXE, con los enlaces y mensajes admitidos.</p></div>
           </li>
           <li>
             <p class="cap-tag mono">TEL</p>
@@ -205,13 +206,13 @@
         <header class="head">
           <p class="kicker"><span>03</span>Descargar</p>
           <h2 id="descargar-t">Descarga, verifica y analiza</h2>
-          <p class="sub">Todos los archivos están en la <a href="https://github.com/kerwilgil/trazip-network/releases/tag/v1.0.0">release 1.0.0</a>.</p>
+          <p class="sub">Todos los archivos están en la <a href="https://github.com/kerwilgil/trazip-network/releases/tag/v1.1.0">release 1.1.0</a>.</p>
         </header>
         <div class="start-grid">
           <ol class="steps">
-            <li><p class="mono">Salto 01</p><h3>Descarga</h3><p>El instalador Setup o el ZIP portable. Ambos traen <code>TRAZIP.exe</code>.</p></li>
-            <li><p class="mono">Salto 02</p><h3>Verifica</h3><p>Compara el SHA-256 con el archivo <code>.sha256</code> que acompaña a cada descarga.</p></li>
-            <li><p class="mono">Salto 03</p><h3>Analiza</h3><p>Abre una captura PCAP o lanza un diagnóstico. Npcap solo hace falta para la captura en vivo.</p></li>
+            <li><p class="mono">Salto 01</p><h3>Descarga</h3><p>El instalador Setup o el ZIP portable de Windows, el ZIP de macOS o el <code>.deb</code> de Ubuntu.</p></li>
+            <li><p class="mono">Salto 02</p><h3>Verifica</h3><p>Compara el SHA-256 con el archivo <code>.sha256</code> que acompaña a cada descarga. Cada plataforma incluye también su SBOM CycloneDX (<code>.cdx.json</code>).</p></li>
+            <li><p class="mono">Salto 03</p><h3>Analiza</h3><p>Abre una captura PCAP o lanza un diagnóstico. Npcap solo hace falta para la captura en vivo en Windows.</p></li>
           </ol>
           <div class="options">
             <article class="option featured">
@@ -219,33 +220,43 @@
               <h3>Windows x64</h3>
               <p>Requiere WebView2. Npcap se instala por separado y solo para capturar en vivo.</p>
               <div class="dl">
-                <a class="btn primary" href="https://github.com/kerwilgil/trazip-network/releases/download/v1.0.0/TRAZIP-1.0.0-Setup.exe">Instalador Setup <span class="size mono">16 MB</span></a>
-                <a class="btn" href="https://github.com/kerwilgil/trazip-network/releases/download/v1.0.0/TRAZIP-1.0.0-portable.zip">ZIP portable <span class="size mono">18 MB</span></a>
+                <a class="btn primary" href="https://github.com/kerwilgil/trazip-network/releases/download/v1.1.0/TRAZIP-1.1.0-Setup.exe">Instalador Setup <span class="size mono">17 MB</span></a>
+                <a class="btn" href="https://github.com/kerwilgil/trazip-network/releases/download/v1.1.0/TRAZIP-1.1.0-portable.zip">ZIP portable <span class="size mono">21 MB</span></a>
               </div>
               <dl class="hashes">
-                <dt>SHA-256 Setup</dt><dd class="mono">529a593104de004bd3d97acc9fbc5b767d2d4e64024dfc5a2a40b356b41bda49</dd>
-                <dt>SHA-256 portable</dt><dd class="mono">095eb15d1b13d5d8d663ce4181e6ccb7d006e0b056d4cda0d2ec4e2f20039a09</dd>
+                <dt>SHA-256 Setup</dt><dd class="mono">80b410c362fa50053a75970d0dd3dfe47cc658f6f43220d413a1275fe507b0f6</dd>
+                <dt>SHA-256 portable</dt><dd class="mono">70c1c5a32fe5b2696e629e928d61c51d59a80652ca06ccc893f5259d5d997945</dd>
               </dl>
             </article>
             <article class="option" id="mac">
-              <p class="tag soft">Distribución inicial</p>
+              <p class="tag soft">Sin notarizar</p>
               <h3>macOS con Apple Silicon</h3>
-              <p>Firma ad hoc, sin Developer ID ni notarización. La primera vez la autorizas en Privacidad y seguridad. No hay versión para Intel.</p>
+              <p>La app no está notarizada por Apple. macOS puede mostrar una advertencia al abrirla. No hay versión para Intel. Las actualizaciones se instalan a mano.</p>
               <ul class="checks">
-                <li>Probado en macOS 27.2.1: interfaz, PCAP, VoIP y Ping</li>
-                <li>Sin verificar aún: captura en vivo BPF, MTR, traceroute, Wi-Fi y exportaciones</li>
-                <li>Las actualizaciones se instalan a mano</li>
+                <li>Probado en macOS 26.6.2 (arm64): interfaz, PCAP, trazas SS7 TXT y pruebas Go</li>
+                <li>La captura local requiere acceso a BPF</li>
               </ul>
               <div class="dl">
-                <a class="btn" href="https://github.com/kerwilgil/trazip-network/releases/download/v1.0.0/TRAZIP-macos-1.0.0-arm64.zip">Descargar ZIP para macOS <span class="size mono">16 MB</span></a>
+                <a class="btn" href="https://github.com/kerwilgil/trazip-network/releases/download/v1.1.0/TRAZIP-macos-1.1.0-arm64.zip">Descargar ZIP para macOS <span class="size mono">17 MB</span></a>
               </div>
               <dl class="hashes">
-                <dt>SHA-256</dt><dd class="mono">a7e0ff91cfb4ede7a93a61df9bffe04e3f51db17accf910a343733a8cb9749ce</dd>
+                <dt>SHA-256</dt><dd class="mono">2189076fc2348df47484040bd3b5f7ac313e16364efd7963a8bae28fc20f8dda</dd>
               </dl>
             </article>
-            <article class="option muted">
-              <h3>Linux</h3>
-              <p>La compilación automatizada ya está verificada. Necesita GTK y WebKitGTK. La distribución para usuarios sigue pendiente.</p>
+            <article class="option" id="ubuntu">
+              <p class="tag">Ubuntu 24.04</p>
+              <h3>Ubuntu 24.04 amd64</h3>
+              <p>Instala con <code>sudo apt install ./trazip_1.1.0_amd64.deb</code>. El paquete instala las dependencias automáticamente. Ábrelo desde el menú de aplicaciones o con <code>trazip</code> en la terminal.</p>
+              <ul class="checks">
+                <li>Funcionan el análisis PCAP, las trazas SS7 TXT, OSINT y los demás módulos</li>
+                <li>Sin captura en vivo, sin escaneo Wi-Fi y sin actualización automática</li>
+              </ul>
+              <div class="dl">
+                <a class="btn" href="https://github.com/kerwilgil/trazip-network/releases/download/v1.1.0/trazip_1.1.0_amd64.deb">Descargar .deb para Ubuntu <span class="size mono">11 MB</span></a>
+              </div>
+              <dl class="hashes">
+                <dt>SHA-256</dt><dd class="mono">f09090e0e0210aed8a40a62ba9f1ca81d17bf2a85b9a0fffeb98913c5e35c9a8</dd>
+              </dl>
             </article>
           </div>
         </div>
@@ -288,11 +299,12 @@
           <p class="sub">¿Encontraste un fallo? Repórtalo en <a href="https://github.com/kerwilgil/trazip-network/issues">GitHub</a>.</p>
         </header>
         <div class="faq">
-          <details><summary>¿Qué sistemas son compatibles?</summary><p>Windows x64 con la versión estable 1.0.0. macOS con Apple Silicon tiene una distribución inicial sin notarizar. Linux compila de forma automatizada, pero aún no tiene distribución para usuarios.</p></details>
+          <details><summary>¿Qué sistemas son compatibles?</summary><p>En la versión 1.1.0: Windows x64, macOS con Apple Silicon (arm64, sin notarizar) y Ubuntu 24.04 amd64 mediante el paquete <code>.deb</code>.</p></details>
+          <details><summary>¿Qué cambia en la versión 1.1.0?</summary><p>Abre trazas SS7 TXT de AXE, distingue el estado de la radio Wi-Fi en Windows, conserva el catálogo CISA KEV entre sesiones y mejora el uso con teclado, el contraste y el foco.</p></details>
           <details><summary>¿Necesito Npcap?</summary><p>Solo para la captura en vivo en Windows, y se instala por separado. Para analizar archivos PCAP no hace falta.</p></details>
           <details><summary>¿Trazip sube mis capturas a algún servidor?</summary><p>No. El análisis de capturas se hace en tu equipo y Trazip no envía telemetría propia. Los diagnósticos activos y las consultas externas transmiten solo lo necesario para esa operación.</p></details>
           <details><summary>¿Puede ver llamadas cifradas?</summary><p>La señalización SIP sin cifrar se analiza, también sobre TCP. Para SIP sobre TLS necesitas aportar claves compatibles; sin ellas, el tráfico se identifica como cifrado. Trazip no descifra SRTP.</p></details>
-          <details><summary>¿Cómo compruebo que la descarga es legítima?</summary><p>Cada archivo de la release tiene su <code>.sha256</code>. Además, el actualizador de Windows verifica la firma Ed25519 del manifiesto <code>update.json</code> antes de instalar nada.</p></details>
+          <details><summary>¿Cómo compruebo que la descarga es legítima?</summary><p>Cada archivo de la release tiene su <code>.sha256</code>. Además, cada plataforma (Windows, macOS y Ubuntu) incluye su inventario de componentes SBOM en formato CycloneDX (<code>.cdx.json</code>). El actualizador de Windows verifica la firma Ed25519 del manifiesto <code>update.json</code> antes de instalar nada.</p></details>
           <details><summary>¿Por qué macOS me pide autorizar la app?</summary><p>La versión para Mac tiene firma ad hoc y no está notarizada por Apple. Ábrela una vez, ve a Ajustes del Sistema, Privacidad y seguridad, y pulsa «Abrir de todos modos». El <code>LEEME.txt</code> del ZIP lo explica paso a paso.</p></details>
           <details><summary>¿Puedo escanear cualquier objetivo?</summary><p>El reconocimiento activo exige autorización y un alcance definido. Las consultas pasivas usan fuentes externas sin sondear el objetivo directamente.</p></details>
         </div>
@@ -304,11 +316,12 @@
         <div class="cta">
           <img class="cta-logo" src="assets/trazip-logo-dark.png" width="180" height="152" alt="Trazip">
           <h2>Tu próximo diagnóstico, con evidencia y en local</h2>
-          <p class="sub">Versión 1.0.0 estable para Windows x64.</p>
+          <p class="sub">Versión 1.1.0 estable para Windows x64, macOS Apple Silicon y Ubuntu 24.04.</p>
           <div class="actions center">
-            <a class="btn primary" href="https://github.com/kerwilgil/trazip-network/releases/download/v1.0.0/TRAZIP-1.0.0-Setup.exe">Descargar para Windows <span aria-hidden="true">→</span></a>
+            <a class="btn primary" href="https://github.com/kerwilgil/trazip-network/releases/download/v1.1.0/TRAZIP-1.1.0-Setup.exe">Descargar para Windows <span aria-hidden="true">→</span></a>
             <a class="btn" href="#mac">macOS Apple Silicon</a>
-            <a class="btn" href="https://github.com/kerwilgil/trazip-network/releases/tag/v1.0.0">Ver la release</a>
+            <a class="btn" href="#ubuntu">Ubuntu 24.04</a>
+            <a class="btn" href="https://github.com/kerwilgil/trazip-network/releases/tag/v1.1.0">Ver la release</a>
           </div>
         </div>
       </div>
@@ -335,16 +348,17 @@
         <div>
           <h4>Descargas</h4>
           <ul>
-            <li><a href="https://github.com/kerwilgil/trazip-network/releases/download/v1.0.0/TRAZIP-1.0.0-Setup.exe">Instalador Windows</a></li>
-            <li><a href="https://github.com/kerwilgil/trazip-network/releases/download/v1.0.0/TRAZIP-1.0.0-portable.zip">Portable Windows</a></li>
-            <li><a href="https://github.com/kerwilgil/trazip-network/releases/download/v1.0.0/TRAZIP-macos-1.0.0-arm64.zip">macOS Apple Silicon</a></li>
+            <li><a href="https://github.com/kerwilgil/trazip-network/releases/download/v1.1.0/TRAZIP-1.1.0-Setup.exe">Instalador Windows</a></li>
+            <li><a href="https://github.com/kerwilgil/trazip-network/releases/download/v1.1.0/TRAZIP-1.1.0-portable.zip">Portable Windows</a></li>
+            <li><a href="https://github.com/kerwilgil/trazip-network/releases/download/v1.1.0/TRAZIP-macos-1.1.0-arm64.zip">macOS Apple Silicon</a></li>
+            <li><a href="https://github.com/kerwilgil/trazip-network/releases/download/v1.1.0/trazip_1.1.0_amd64.deb">Ubuntu 24.04 amd64</a></li>
           </ul>
         </div>
         <div>
           <h4>Proyecto</h4>
           <ul>
             <li><a href="https://github.com/kerwilgil/trazip-network">Repositorio</a></li>
-            <li><a href="https://github.com/kerwilgil/trazip-network/releases/tag/v1.0.0">Versión 1.0.0</a></li>
+            <li><a href="https://github.com/kerwilgil/trazip-network/releases/tag/v1.1.0">Versión 1.1.0</a></li>
             <li><a href="https://github.com/kerwilgil/trazip-network/issues">Reportar un fallo</a></li>
             <li><a href="https://github.com/sponsors/kerwilgil">Patrocinar</a></li>
             <li><a href="https://kerwilgil.vercel.app">Más proyectos de Kerwil</a></li>
@@ -352,7 +366,7 @@
         </div>
       </div>
       <div class="legal">
-        <p>© 2026 <a href="https://kerwilgil.vercel.app">Kerwil Gil</a>. Trazip v1.0.0.</p>
+        <p>© 2026 <a href="https://kerwilgil.vercel.app">Kerwil Gil</a>. Trazip v1.1.0.</p>
         <p>El instalador incluye los avisos y textos de licencias de terceros.</p>
       </div>
     </div>
