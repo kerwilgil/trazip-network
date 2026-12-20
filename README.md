@@ -1,6 +1,6 @@
 <div align="center">
   <img src="assets/branding/trazip-logo-square.png" alt="Logo oficial de Trazip" width="144">
-  <h1>TRAZIP 1.1.0</h1>
+  <h1>Trazip 1.1.0</h1>
   <p><strong>Diagnóstico, observabilidad y análisis defensivo de redes y VoIP desde el escritorio.</strong></p>
   <p>
     <img src="https://img.shields.io/badge/Go-backend-007D9C?logo=go&amp;logoColor=white" alt="Backend Go">
@@ -12,9 +12,9 @@
 
 Trazip reúne diagnósticos de conectividad, análisis de tráfico e inteligencia de red en una sola sesión. Procesa las capturas localmente y distingue las observaciones de los datos que aportan proveedores externos.
 
-## Descargas de TRAZIP 1.1.0
+## Descargas de Trazip 1.1.0
 
-En [Descargas oficiales](https://github.com/kerwilgil/trazip-network/releases) encontrarás los paquetes publicados. Comprueba que el encabezado indique **v1.1.0** antes de descargar. Si todavía aparece una versión anterior, la nueva distribución sigue en preparación. Cada descarga tiene un archivo `.sha256` para verificar su integridad. Además, cada plataforma (Windows, macOS y Ubuntu) incluye su inventario de componentes SBOM en formato CycloneDX (`.cdx.json`).
+En [Descargas oficiales](https://github.com/kerwilgil/trazip-network/releases) encontrarás los paquetes publicados. Comprueba que el encabezado indique **v1.1.0** antes de descargar. Cada descarga tiene un archivo `.sha256` para verificar su integridad. Además, cada plataforma (Windows, macOS y Ubuntu) incluye su inventario de componentes SBOM en formato CycloneDX (`.cdx.json`).
 
 | Plataforma | Paquete | Uso y límites |
 |---|---|---|
@@ -70,4 +70,4 @@ El actualizador de Windows verifica la firma Ed25519 del manifiesto y los hashes
 
 ## Tecnología
 
-TRAZIP utiliza Go 1.26.12 y Wails con una interfaz React y TypeScript en español e inglés. Este repositorio distribuye la aplicación y su documentación. El código fuente se gestiona por separado.
+Trazip utiliza Go 1.26.12 y Wails con una interfaz React y TypeScript en español e inglés. Este repositorio distribuye la aplicación y su documentación. El código fuente se gestiona por separado.
